@@ -1,0 +1,17 @@
+{
+  "facet_comparison.csv": {
+    "byte_identical": true
+  },
+  "facet_comparison.pdf": {
+    "render_identical": true
+  },
+  "facet_comparison.png": {
+    "byte_identical": true
+  },
+  "relief_layout.pdf": {
+    "render_identical": true
+  },
+  "summary.json": {
+    "byte_identical": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "bias.png": {
+    "main": "cfbd541bbc7ae0c06b5195ce5f73bd2a66f0ec524aec2e6fdf78257cc93fa70c",
+    "replay": "cfbd541bbc7ae0c06b5195ce5f73bd2a66f0ec524aec2e6fdf78257cc93fa70c",
+    "equal": true
+  },
+  "coarse.csv": {
+    "main": "ce26a66ca96c0170fd5b95616e745b5e74c5f51cb1ea3aa430796eb3b927faf6",
+    "replay": "ce26a66ca96c0170fd5b95616e745b5e74c5f51cb1ea3aa430796eb3b927faf6",
+    "equal": true
+  },
+  "grid18.npz": {
+    "main": "dc8bb5b2ee49dfadfacddcebaeaea63dd61b05d1606b4546f7de6aafe9c70efb",
+    "replay": "dc8bb5b2ee49dfadfacddcebaeaea63dd61b05d1606b4546f7de6aafe9c70efb",
+    "equal": true
+  },
+  "grid26.npz": {
+    "main": "c2b45ba20fe7cf5f1bb824d9585b9b755b2a1719741c0fd5152700a970f29163",
+    "replay": "c2b45ba20fe7cf5f1bb824d9585b9b755b2a1719741c0fd5152700a970f29163",
+    "equal": true
+  },
+  "refined.csv": {
+    "main": "13fd79c6afcb74802880af3624d6f7567366b2d6c5da72f31253259e7c7b69a4",
+    "replay": "13fd79c6afcb74802880af3624d6f7567366b2d6c5da72f31253259e7c7b69a4",
+    "equal": true
+  },
+  "summary.json": {
+    "main": "73d3875c11d32c0da1733454e055da46f948d5b05b699f3a0d68a99be5738e57",
+    "replay": "73d3875c11d32c0da1733454e055da46f948d5b05b699f3a0d68a99be5738e57",
+    "equal": true
+  }
+}

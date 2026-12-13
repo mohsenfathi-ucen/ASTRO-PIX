@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "grid": 18,
+      "probe_power": 0.999962779928089,
+      "parseval": 4.440892098500626e-16
+    },
+    {
+      "grid": 26,
+      "probe_power": 0.9999632094620647,
+      "parseval": 4.440892098500626e-16
+    }
+  ],
+  "tangent_refinement_change_pp": 0.36105416855496686,
+  "gate_pass": true,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}

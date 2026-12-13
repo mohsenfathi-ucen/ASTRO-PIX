@@ -1,0 +1,23 @@
+{
+  "independent_normal_equations": [
+    {
+      "source": 1,
+      "normal_equations_mass_bias_percent": 0.9171752429466887,
+      "difference_percent": 3.4416913763379853e-15,
+      "position_error_mm": 0.00730468644558067
+    },
+    {
+      "source": 2,
+      "normal_equations_mass_bias_percent": 0.1649122115826123,
+      "difference_percent": 8.659739592076221e-15,
+      "position_error_mm": 0.01747826108956567
+    },
+    {
+      "source": 3,
+      "normal_equations_mass_bias_percent": 0.9262882447946331,
+      "difference_percent": 4.107825191113079e-15,
+      "position_error_mm": 0.017183898006452394
+    }
+  ],
+  "pupil_power_quadrature_relative_error": 8.56357207368319e-11
+}

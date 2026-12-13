@@ -1,0 +1,198 @@
+{
+  "geometry": {
+    "facets": 4096,
+    "sag_range_um": 8.09682655006391,
+    "max_slope_rad_approx": 0.001569851882536307,
+    "max_exact_slope_angle_rad": 0.0015698505929389408,
+    "max_paraxial_subhalo_deflection_rad": 0.0007692274224427904,
+    "pupil_NA": 0.0012931339126216496,
+    "max_boundary_jump_nm": 191.47288164460437,
+    "median_boundary_endpoint_jump_nm": 0.6788097610700559,
+    "facet_Fresnel_number": 0.32051282051282054
+  },
+  "fft": [
+    {
+      "M": 18,
+      "H": 128,
+      "dx_mm": 0.02,
+      "kind": "gaussian",
+      "probe_power_fraction": 0.9999627676517333,
+      "facet_error_pct": [
+        3.4485113026784147,
+        2.0201664879825496,
+        1.5185302914097558
+      ],
+      "continuous_vs_geometric_diff_error_pct": [
+        10.524153552740081,
+        11.668320619811588,
+        8.60678968707034
+      ]
+    },
+    {
+      "M": 18,
+      "H": 128,
+      "dx_mm": 0.02,
+      "kind": "hard",
+      "probe_power_fraction": 0.9642724500394093,
+      "facet_error_pct": [
+        6.894240435426486,
+        3.051667889606538,
+        3.9269070511586253
+      ],
+      "continuous_vs_geometric_diff_error_pct": [
+        16.5549206532455,
+        17.504153927803777,
+        16.50875610592593
+      ]
+    },
+    {
+      "M": 18,
+      "H": 256,
+      "dx_mm": 0.02,
+      "kind": "hard",
+      "probe_power_fraction": 0.9820669295597056,
+      "facet_error_pct": [
+        6.82807839344728,
+        3.028355684994868,
+        3.9104716995732476
+      ],
+      "continuous_vs_geometric_diff_error_pct": [
+        17.198026404827196,
+        18.414195133015067,
+        17.641455498894832
+      ]
+    },
+    {
+      "M": 18,
+      "H": 384,
+      "dx_mm": 0.02,
+      "kind": "hard",
+      "probe_power_fraction": 0.9880398681041894,
+      "facet_error_pct": [
+        6.813683838887736,
+        3.0248152634761816,
+        3.910865373057546
+      ],
+      "continuous_vs_geometric_diff_error_pct": [
+        17.428334003013752,
+        18.75187287956815,
+        18.083278148152598
+      ]
+    },
+    {
+      "M": 18,
+      "H": 256,
+      "dx_mm": 0.01,
+      "kind": "hard",
+      "probe_power_fraction": 0.9642713300128004,
+      "facet_error_pct": [
+        7.076653427362135,
+        3.20891663481625,
+        4.029140262304528
+      ],
+      "continuous_vs_geometric_diff_error_pct": [
+        16.555124192588394,
+        17.50391552306926,
+        16.508885337956514
+      ]
+    }
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "rs": {
+    "H": 64,
+    "dx_mm": 0.04,
+    "points": [
+      [
+        0.97,
+        0.24
+      ],
+      [
+        0.9,
+        0.24
+      ],
+      [
+        1.04,
+        0.24
+      ],
+      [
+        0.97,
+        0.17
+      ],
+      [
+        0.97,
+        0.31
+      ],
+      [
+        -0.95,
+        0
+      ],
+      [
+        0,
+        0.95
+      ],
+      [
+        0,
+        -0.95
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "relative_RS_vs_Fresnel_continuous_delta_pct": [
+      0.8283299351077386,
+      1.4172552859926801,
+      0.44941116895179967
+    ],
+    "fresnel_facet_error_pct": [
+      7.5463555101647515,
+      6.043060204455953,
+      3.7810883739422168
+    ],
+    "RS_facet_error_pct": [
+      7.516330310759113,
+      6.07573788075893,
+      3.773808191049172
+    ],
+    "note": "Same thin screens and ideal relay; nine selected probes. Not full-device or sidewall validation."
+  },
+  "alternatives": {
+    "M": 18,
+    "H": 128,
+    "dx_mm": 0.02,
+    "results_pct": {
+      "tangent": [
+        3.4485113026784147,
+        2.0201664879825496,
+        1.5185302914097558
+      ],
+      "quadratic": [
+        0.5508364732791687,
+        0.6936892460275653,
+        0.2866732190671551
+      ],
+      "continuous_10nm": [
+        0.4516801517232412,
+        0.4137889544832447,
+        0.3134300649346575
+      ],
+      "continuous_20nm": [
+        1.4662197694472805,
+        1.4040492109380502,
+        0.9802887372746355
+      ],
+      "continuous_50nm": [
+        6.914474002241941,
+        6.772073615077507,
+        4.533582138045527
+      ]
+    },
+    "note": "Ideal quadratic Taylor facets; 3 vs 6 polynomial coefficients, no fabrication comparison. Quantized continuous height sampled at screen step, zero-reference quantization, no lateral fabrication blur."
+  },
+  "direct_fft_check": {
+    "max_absolute_brightness_difference": 5.440092820663267e-15,
+    "max_relative_to_peak": 5.653162084247663e-15
+  }
+}

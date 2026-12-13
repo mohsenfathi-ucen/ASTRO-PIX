@@ -1,0 +1,33 @@
+{
+  "max_mass_bias_pct": 1.2348357709545343,
+  "max_pos_error_mm": 0.06512795504177894,
+  "max_grid_change_pp": 0.11279953416800659,
+  "all_fits_success": true,
+  "smooth_control_max_bias_pct": 5.218048215738236e-13,
+  "validation": [
+    {
+      "grid": 18,
+      "probe_fraction": 0.999962779928089,
+      "parseval": 4.440892098500626e-16,
+      "derivative_error": [
+        3.575483737903906e-10,
+        3.3243129381648596e-09,
+        3.1687097387592808e-09
+      ]
+    },
+    {
+      "grid": 26,
+      "probe_fraction": 0.9999632094620647,
+      "parseval": 4.440892098500626e-16,
+      "derivative_error": [
+        3.651326740310414e-10,
+        2.1339895352233405e-09,
+        2.434821794165476e-09
+      ]
+    }
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "gate_pass": true
+}

@@ -1,0 +1,5 @@
+{
+  "worst_source_original_index": 9,
+  "nominal_original_grid_error_pct": 5.517366449647279,
+  "note": "Targeted refinements on the source with highest original nominal error at 0.5 mm. Detector refinement changes sampled positions; not a formal continuum error bound."
+}

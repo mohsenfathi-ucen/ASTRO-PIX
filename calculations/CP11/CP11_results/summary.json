@@ -1,0 +1,117 @@
+{
+  "pupil_radius_mm": 0.12931339126216496,
+  "NA": 0.0012931339126216496,
+  "probe_power_fraction": [
+    0.9999627739725019,
+    0.9999627663025545,
+    0.9999627663025545,
+    0.9999627644123551
+  ],
+  "parseval_max": 4.440892098500626e-16,
+  "mass_bias_refinement_pp": 0.29385667092460943,
+  "derivative_max": 1.060834478479149e-06,
+  "gate_pass": true,
+  "MC_1e7": {
+    "1": {
+      "n": 2000,
+      "mass_bias": 0.9171752429466853,
+      "mc_mass_bias": 0.9174236331097955,
+      "mass_sigma": 1.0369994327768952,
+      "mc_mass_sigma": 1.0306559267470328,
+      "mean_z": 0.01071200758846039,
+      "mass_sigma_rel_error": 0.006117174059464658,
+      "position_sigma_mm": [
+        0.015947753114135044,
+        0.021875515425398683
+      ]
+    },
+    "2": {
+      "n": 2000,
+      "mass_bias": 0.16491221158262095,
+      "mc_mass_bias": 0.14402202477086337,
+      "mass_sigma": 0.940909273985195,
+      "mc_mass_sigma": 0.9510342143101499,
+      "mean_z": -0.9929092860550247,
+      "mass_sigma_rel_error": 0.010760804048695505,
+      "position_sigma_mm": [
+        0.02258368262741762,
+        0.018405235704149953
+      ]
+    },
+    "3": {
+      "n": 2000,
+      "mass_bias": 0.9262882447946372,
+      "mc_mass_bias": 0.9085576800614533,
+      "mass_sigma": 0.6016265059760598,
+      "mc_mass_sigma": 0.593819202820097,
+      "mean_z": -1.3179854155041997,
+      "mass_sigma_rel_error": 0.012976993331263675,
+      "position_sigma_mm": [
+        0.012426755913764347,
+        0.007651716498820248
+      ]
+    }
+  },
+  "MC_1e6": {
+    "1": {
+      "n": 2000,
+      "mass_bias": 0.9217969486989657,
+      "mc_mass_bias": 0.7357079957855462,
+      "mass_sigma": 3.2983728166955517,
+      "mc_mass_sigma": 3.3046523077166143,
+      "mean_z": -2.5231080396365706,
+      "mass_sigma_rel_error": 0.0019038148111327757,
+      "position_sigma_mm": [
+        0.05057672139698116,
+        0.0694439627231137
+      ]
+    },
+    "2": {
+      "n": 2000,
+      "mass_bias": 0.16537466524386868,
+      "mc_mass_bias": 0.24788492875942383,
+      "mass_sigma": 2.9932293716238387,
+      "mc_mass_sigma": 2.9195227466031266,
+      "mean_z": 1.2327726021351373,
+      "mass_sigma_rel_error": 0.024624449338717325,
+      "position_sigma_mm": [
+        0.07168914606913676,
+        0.058428599795751004
+      ]
+    },
+    "3": {
+      "n": 2000,
+      "mass_bias": 0.9278816080559638,
+      "mc_mass_bias": 0.8593764896343509,
+      "mass_sigma": 1.9152739133020669,
+      "mc_mass_sigma": 1.916103059534426,
+      "mean_z": -1.599584273909969,
+      "mass_sigma_rel_error": 0.0004329126119246851,
+      "position_sigma_mm": [
+        0.03951178744361772,
+        0.024317734105694037
+      ]
+    }
+  },
+  "slm_sampling": [
+    {
+      "source": 1,
+      "slm_refinement": 0.010364423922954943,
+      "error_fine": 0.023786595306325726
+    },
+    {
+      "source": 2,
+      "slm_refinement": 0.005577349466964986,
+      "error_fine": 0.0275829948916475
+    },
+    {
+      "source": 3,
+      "slm_refinement": 0.007453410719714273,
+      "error_fine": 0.008788352562889411
+    }
+  ],
+  "model": "finite Gaussian apodized circular pupil; scalar co-located screens; matched blank; local linear recovery; synthetic source and macro known",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}

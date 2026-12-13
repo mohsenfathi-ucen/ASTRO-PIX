@@ -1,0 +1,16 @@
+{
+  "seed": 20261212,
+  "generator_grid": [
+    18,
+    128,
+    0.02
+  ],
+  "fit_grid": [
+    18,
+    64,
+    0.04
+  ],
+  "source": 1,
+  "trials_per_injection_count": 8,
+  "note": "Exact nonlinear fit of m,x,y; fixed s and macro model. Coarse fit and fine faceted injection, mismatched gain/shift/quadratic/sinusoidal background; fit includes linear gradients but not exact mismatch. Limited pilot, not population coverage. Formal local covariance."
+}

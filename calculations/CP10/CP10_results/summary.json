@@ -1,0 +1,34 @@
+{
+  "model": "scalar reciprocal Fresnel screen with ideal Gaussian-apodized relay; co-located thin phase plates; no reflection, vector fields, physical relay prescription or wall scattering",
+  "chosen_waist_mm": 0.24,
+  "coarse_score": {
+    "0.08": 1.061764706575472,
+    "0.16": 0.4667141667273616,
+    "0.24": 0.41883096131093583
+  },
+  "refinement_max_abs_delta": 0.01637606968631107,
+  "gaussian_control": [
+    [
+      0.2800871100546184,
+      0.28008711005461834,
+      2.220446049250313e-16
+    ],
+    [
+      0.17779819263616542,
+      0.1777981926361654,
+      2.220446049250313e-16
+    ],
+    [
+      0.19277182518480115,
+      0.19277182517126532,
+      7.021694337083773e-11
+    ]
+  ],
+  "parseval_max_error": 5.551115123125783e-16,
+  "height_range_um": 7.846046556425013,
+  "max_slope_deg": 0.08994581344151112,
+  "gate_pass": true,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}
